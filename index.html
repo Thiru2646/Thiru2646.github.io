@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Thirupathi Reddy | Data Engineer</title>
+<meta name="description" content="Thirupathi Reddy — Data Engineer in London building real-time data pipelines and streaming systems with Python, Kafka, Spark, AWS, Snowflake, dbt and Airflow." />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          pine: { 950: '#0a0f0d', 900: '#0d1512', 800: '#12201a', 700: '#1a2e24' },
+          accent: { DEFAULT: '#10b981', dark: '#059669', light: '#34d399' }
+        },
+        fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'] }
+      }
+    }
+  }
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<style>
+  body { background: #0a0f0d; }
+  .hero-glow {
+    background:
+      radial-gradient(ellipse 60% 50% at 20% 40%, rgba(16,185,129,.16), transparent 60%),
+      radial-gradient(ellipse 50% 40% at 85% 15%, rgba(16,185,129,.08), transparent 60%),
+      linear-gradient(180deg, #0c1611 0%, #0a0f0d 100%);
+  }
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+  .card-hover { transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease; }
+  .card-hover:hover { transform: translateY(-6px); border-color: rgba(16,185,129,.55); box-shadow: 0 18px 40px -18px rgba(16,185,129,.35); }
+  ::selection { background: #10b981; color: #06231a; }
+  .nav-link { position: relative; }
+  .nav-link::after { content:''; position:absolute; left:0; bottom:-4px; height:2px; width:0; background:#10b981; transition:width .25s ease; }
+  .nav-link:hover::after { width:100%; }
+</style>
+</head>
+<body class="bg-pine-950 text-stone-200 font-sans antialiased">
+
+<!-- ===== NAV ===== -->
+<header class="fixed top-0 inset-x-0 z-50 bg-pine-950/85 backdrop-blur-md border-b border-white/5">
+  <nav class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
+    <a href="#home" class="text-lg font-extrabold tracking-wide text-stone-50">THIRUPATHI<span class="text-accent">.</span></a>
+    <div class="hidden md:flex items-center gap-8 text-sm font-medium text-stone-300">
+      <a href="#home" class="nav-link hover:text-stone-50">Home</a>
+      <a href="#about" class="nav-link hover:text-stone-50">About</a>
+      <a href="#skills" class="nav-link hover:text-stone-50">Skills</a>
+      <a href="#projects" class="nav-link hover:text-stone-50">Projects</a>
+      <a href="#contact" class="nav-link hover:text-stone-50">Contact</a>
+    </div>
+    <button id="menuBtn" class="md:hidden text-stone-200 p-2" aria-label="Open menu" aria-expanded="false">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </nav>
+  <div id="mobileMenu" class="hidden md:hidden border-t border-white/5 bg-pine-950/95">
+    <div class="px-5 py-4 flex flex-col gap-3 text-sm font-medium text-stone-200">
+      <a href="#home" class="mobile-link py-1">Home</a>
+      <a href="#about" class="mobile-link py-1">About</a>
+      <a href="#skills" class="mobile-link py-1">Skills</a>
+      <a href="#projects" class="mobile-link py-1">Projects</a>
+      <a href="#contact" class="mobile-link py-1">Contact</a>
+    </div>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section id="home" class="hero-glow min-h-screen flex items-center pt-16">
+  <div class="max-w-6xl mx-auto px-5 sm:px-8 py-24 w-full">
+    <p class="reveal text-accent font-semibold tracking-[0.25em] text-xs sm:text-sm mb-5">DATA ENGINEER &bull; STREAMING &bull; PIPELINES</p>
+    <h1 class="reveal text-5xl sm:text-6xl lg:text-7xl font-extrabold text-stone-50 leading-tight">Hi, I'm <span class="text-accent">Thirupathi</span>.</h1>
+    <h2 class="reveal text-2xl sm:text-3xl font-semibold text-stone-300 mt-4">Data Engineer</h2>
+    <p class="reveal text-stone-400 text-base sm:text-lg leading-relaxed max-w-2xl mt-6">
+      I build real-time data pipelines and streaming systems that turn raw events into trusted, live analytics.
+    </p>
+    <div class="reveal flex flex-wrap gap-4 mt-10">
+      <a href="#projects" class="inline-block bg-accent hover:bg-accent-dark text-[#06231a] font-semibold px-7 py-3.5 rounded-lg transition-colors shadow-lg shadow-accent/25">View My Projects</a>
+      <a href="#contact" class="inline-block border border-stone-600 hover:border-accent hover:text-accent-light text-stone-100 font-semibold px-7 py-3.5 rounded-lg transition-colors">Let's Connect</a>
+    </div>
+    <p class="reveal text-stone-500 text-sm mt-10 flex items-center gap-2">
+      <svg class="w-4 h-4 text-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-5.5-7-11a7 7 0 1114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+      London, UK
+    </p>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="py-24 bg-pine-950">
+  <div class="max-w-6xl mx-auto px-5 sm:px-8">
+    <p class="reveal text-accent font-semibold tracking-[0.25em] text-xs mb-3">ABOUT ME</p>
+    <h2 class="reveal text-3xl sm:text-4xl font-bold text-stone-50 mb-8">About</h2>
+    <div class="grid md:grid-cols-5 gap-10">
+      <div class="md:col-span-3 reveal space-y-5 text-stone-400 leading-relaxed">
+        <p>
+          I'm a data engineer based in London with <span class="text-stone-200 font-medium">2 years of experience, including a data engineering internship</span>.
+          My focus is real-time streaming, data pipelines, and cloud data platforms — systems that ingest events the moment they happen,
+          validate them, and make them trustworthy for analytics.
+        </p>
+        <p>
+          I'm currently pursuing an <span class="text-stone-200 font-medium">MSc in Computer Science at the University of East London</span>,
+          expected to finish in <span class="text-stone-200 font-medium">January 2027</span>. My recent work centres on streaming architectures
+          with Kafka and Spark Structured Streaming, event-time processing with watermarking, and data-quality engineering —
+          deduplication, schema validation, and dead-letter queues for bad records.
+        </p>
+        <p>
+          I care about pipelines that are observable and honest about their data: if a record is late, duplicated, or malformed,
+          the system should say so, not silently drop it.
+        </p>
+      </div>
+      <div class="md:col-span-2 reveal">
+        <div class="bg-pine-800/60 border border-white/5 rounded-2xl p-6 space-y-5">
+          <div>
+            <p class="text-xs uppercase tracking-widest text-stone-500 mb-1">Education</p>
+            <p class="text-stone-100 font-medium">MSc Computer Science</p>
+            <p class="text-stone-400 text-sm">University of East London — expected Jan 2027</p>
+          </div>
+          <div class="border-t border-white/5 pt-5">
+            <p class="text-xs uppercase tracking-widest text-stone-500 mb-1">Experience</p>
+            <p class="text-stone-100 font-medium">2 years</p>
+            <p class="text-stone-400 text-sm">Including a data engineering internship</p>
+          </div>
+          <div class="border-t border-white/5 pt-5">
+            <p class="text-xs uppercase tracking-widest text-stone-500 mb-1">Focus</p>
+            <p class="text-stone-400 text-sm">Real-time streaming &bull; Data pipelines &bull; Cloud data platforms</p>
+          </div>
+          <div class="border-t border-white/5 pt-5">
+            <p class="text-xs uppercase tracking-widest text-stone-500 mb-1">Location</p>
+            <p class="text-stone-100 font-medium">London, UK</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section id="skills" class="py-24 bg-pine-900/50">
+  <div class="max-w-6xl mx-auto px-5 sm:px-8">
+    <p class="reveal text-accent font-semibold tracking-[0.25em] text-xs mb-3">WHAT I WORK WITH</p>
+    <h2 class="reveal text-3xl sm:text-4xl font-bold text-stone-50 mb-4">Skills</h2>
+    <p class="reveal text-stone-400 max-w-2xl mb-12">The core stack I use to design, build, and run data pipelines — from ingestion and streaming to warehousing and transformation.</p>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="reveal card-hover bg-pine-800/60 border border-white/5 rounded-2xl p-6">
+        <div class="w-11 h-11 rounded-xl bg-accent/15 flex items-center justify-center mb-4">
+          <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 9l-4 3 4 3m8-6l4 3-4 3M13 5l-2 14"/></svg>
+        </div>
+        <h3 class="text-stone-50 font-semibold mb-3">Languages &amp; Querying</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="text-xs font-medium bg-accent/10 text-accent-light border border-accent/20 rounded-full px-3 py-1">Python</span>
+          <span class="text-xs font-medium bg-accent/10 text-accent-light border border-accent/20 rounded-full px-3 py-1">SQL</span>
+        </div>
+      </div>
+
+      <div class="reveal card-hover bg-pine-800/60 border border-white/5 rounded-2xl p-6">
+        <div class="w-11 h-11 rounded-xl bg-accent/15 flex items-center justify-center mb-4">
+          <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 18a4 4 0 01-.6-7.95A5.5 5.5 0 0117.3 8.6 4.5 4.5 0 0117 18H7z"/></svg>
+        </div>
+        <h3 class="text-stone-50 font-semibold mb-3">Cloud &amp; Warehousing</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="text-xs font-medium bg-accent/10 text-accent-light border border-accent/20 rounded-full px-3 py-1">AWS</span>
+          <span class="text-xs font-medium bg-accent/10 text-accent-light border border-accent/20 rounded-full px-3 py-1">Snowflake</span>
+        </div>
+      </div>
+
+      <div class="reveal card-hover bg-pine-800/60 border border-white/5 rounded-2xl p-6">
+        <div class="w-11 h-11 rounded-xl bg-accent/15 flex items-center justify-center mb-4">
+          <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 3L4.5 13.5H11L10 21l8.5-10.5H12L13 3z"/></svg>
+        </div>
+        <h3 class="text-stone-50 font-semibold mb-3">Streaming &amp; Processing</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="text-xs font-medium bg-accent/10 text-accent-light border border-accent/20 rounded-full px-3 py-1">Apache Kafka</span>
+          <span class="text-xs font-medium bg-accent/10 text-accent-light border border-accent/20 rounded-full px-3 py-1">Apache Spark</span>
+        </div>
+      </div>
+
+      <div class="reveal card-hover bg-pine-800/60 border border-white/5 rounded-2xl p-6">
+        <div class="w-11 h-11 rounded-xl bg-accent/15 flex items-center justify-center mb-4">
+          <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h10M4 12h16M4 18h7M18 15l3 3-3 3"/></svg>
+        </div>
+        <h3 class="text-stone-50 font-semibold mb-3">Orchestration &amp; Transformation</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="text-xs font-medium bg-accent/10 text-accent-light border border-accent/20 rounded-full px-3 py-1">Apache Airflow</span>
+          <span class="text-xs font-medium bg-accent/10 text-accent-light border border-accent/20 rounded-full px-3 py-1">dbt</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section id="projects" class="py-24 bg-pine-950">
+  <div class="max-w-6xl mx-auto px-5 sm:px-8">
+    <p class="reveal text-accent font-semibold tracking-[0.25em] text-xs mb-3">FEATURED WORK</p>
+    <h2 class="reveal text-3xl sm:text-4xl font-bold text-stone-50 mb-4">Projects</h2>
+    <p class="reveal text-stone-400 max-w-2xl mb-12">A selection of data engineering projects — real-time streaming pipelines, geospatial analytics, and smart-home telemetry.</p>
+
+    <div class="grid md:grid-cols-3 gap-6 items-stretch">
+
+      <!-- Project 1 -->
+      <article class="reveal card-hover relative bg-pine-800/60 border border-accent/30 rounded-2xl p-7 flex flex-col">
+        <span class="absolute -top-3 right-6 bg-accent text-[#06231a] text-[11px] font-bold tracking-wider px-3 py-1 rounded-full">MAIN PROJECT</span>
+        <p class="text-accent text-xs font-semibold tracking-[0.2em] mb-3">PROJECT 01</p>
+        <h3 class="text-xl font-bold text-stone-50 leading-snug mb-3">Real-Time Streaming &amp; Data Engineering Pipelines</h3>
+        <p class="text-stone-400 text-sm leading-relaxed mb-4">
+          A real-time pipeline that ingests high-velocity events, validates and aggregates them in event-time windows
+          with watermarking, deduplication, and a dead-letter queue for bad records — with an interactive live dashboard demo.
+        </p>
+        <ul class="text-stone-400 text-sm space-y-1.5 mb-5">
+          <li class="flex gap-2"><span class="text-accent">&#9656;</span>30,000-event simulation run</li>
+          <li class="flex gap-2"><span class="text-accent">&#9656;</span>90.9% data-quality score</li>
+          <li class="flex gap-2"><span class="text-accent">&#9656;</span>10 passing unit tests</li>
+        </ul>
+        <div class="flex flex-wrap gap-2 mb-6">
+          <span class="text-[11px] font-medium text-accent-light">Python</span>
+          <span class="text-[11px] font-medium text-accent-light">Kafka</span>
+          <span class="text-[11px] font-medium text-accent-light">Spark Structured Streaming</span>
+          <span class="text-[11px] font-medium text-accent-light">AWS</span>
+        </div>
+        <div class="mt-auto flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
+          <a href="https://thiru2646.github.io/real-time-streaming-data-pipelines/" target="_blank" rel="noopener" class="text-accent hover:text-accent-light">Live Demo &rarr;</a>
+          <a href="https://github.com/Thiru2646/real-time-streaming-data-pipelines" target="_blank" rel="noopener" class="text-stone-300 hover:text-stone-50">GitHub &rarr;</a>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="reveal card-hover bg-pine-800/60 border border-white/5 rounded-2xl p-7 flex flex-col">
+        <p class="text-accent text-xs font-semibold tracking-[0.2em] mb-3">PROJECT 02</p>
+        <h3 class="text-xl font-bold text-stone-50 leading-snug mb-3">Real-Time City Route Planner</h3>
+        <p class="text-stone-400 text-sm leading-relaxed mb-4">
+          Models London as a road-network graph and recalculates the fastest route with Dijkstra's algorithm
+          as congestion changes, driven by simulated streaming traffic events.
+        </p>
+        <ul class="text-stone-400 text-sm space-y-1.5 mb-5">
+          <li class="flex gap-2"><span class="text-accent">&#9656;</span>Interactive route-planning demo</li>
+          <li class="flex gap-2"><span class="text-accent">&#9656;</span>Congestion-aware re-routing</li>
+          <li class="flex gap-2"><span class="text-accent">&#9656;</span>Streaming traffic event design</li>
+        </ul>
+        <div class="flex flex-wrap gap-2 mb-6">
+          <span class="text-[11px] font-medium text-accent-light">Python</span>
+          <span class="text-[11px] font-medium text-accent-light">Dijkstra</span>
+          <span class="text-[11px] font-medium text-accent-light">Kafka</span>
+          <span class="text-[11px] font-medium text-accent-light">Spark</span>
+        </div>
+        <div class="mt-auto flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
+          <a href="https://thiru2646.github.io/real-time-city-route-planner/" target="_blank" rel="noopener" class="text-accent hover:text-accent-light">Live Demo &rarr;</a>
+          <a href="https://github.com/Thiru2646/real-time-city-route-planner" target="_blank" rel="noopener" class="text-stone-300 hover:text-stone-50">GitHub &rarr;</a>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="reveal card-hover bg-pine-800/60 border border-white/5 rounded-2xl p-7 flex flex-col">
+        <p class="text-accent text-xs font-semibold tracking-[0.2em] mb-3">PROJECT 03</p>
+        <h3 class="text-xl font-bold text-stone-50 leading-snug mb-3">EasyLife Smart Utility &amp; Household Energy Optimizer</h3>
+        <p class="text-stone-400 text-sm leading-relaxed mb-4">
+          An automated telemetry platform aggregating IoT smart-meter data, real-time grid pricing, and weather feeds
+          to recommend cost-efficient appliance schedules and off-peak usage.
+        </p>
+        <ul class="text-stone-400 text-sm space-y-1.5 mb-5">
+          <li class="flex gap-2"><span class="text-accent">&#9656;</span>High-frequency IoT telemetry</li>
+          <li class="flex gap-2"><span class="text-accent">&#9656;</span>Time-series cost forecasting</li>
+          <li class="flex gap-2"><span class="text-accent">&#9656;</span>Off-peak scheduling optimisation</li>
+        </ul>
+        <div class="flex flex-wrap gap-2 mb-6">
+          <span class="text-[11px] font-medium text-accent-light">IoT</span>
+          <span class="text-[11px] font-medium text-accent-light">Time-Series</span>
+          <span class="text-[11px] font-medium text-accent-light">Python</span>
+          <span class="text-[11px] font-medium text-accent-light">Spark</span>
+        </div>
+        <div class="mt-auto text-sm font-semibold">
+          <span class="text-stone-500">In Development &rarr;</span>
+        </div>
+      </article>
+    </div>
+
+    <p class="reveal text-stone-500 text-xs leading-relaxed mt-8 max-w-3xl">
+      Note: the live demos for Projects 01 and 02 run on simulated data. Kafka, Spark, and AWS form the production
+      architecture design for these systems; the demos reproduce the pipeline behaviour in the browser and in Python.
+    </p>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="py-24 bg-pine-900/50">
+  <div class="max-w-6xl mx-auto px-5 sm:px-8">
+    <p class="reveal text-accent font-semibold tracking-[0.25em] text-xs mb-3">GET IN TOUCH</p>
+    <h2 class="reveal text-3xl sm:text-4xl font-bold text-stone-50 mb-4">Contact</h2>
+    <p class="reveal text-stone-400 max-w-2xl mb-12">
+      I'm open to data engineering opportunities and collaborations. The fastest way to reach me is by email or LinkedIn.
+    </p>
+
+    <div class="grid sm:grid-cols-3 gap-6">
+      <a href="mailto:dtrtheprince@gmail.com" class="reveal card-hover block bg-pine-800/60 border border-white/5 rounded-2xl p-6">
+        <div class="w-11 h-11 rounded-xl bg-accent/15 flex items-center justify-center mb-4">
+          <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 7a2 2 0 012-2h14a2 2 0 012 2v10a2 2 0 01-2 2H5a2 2 0 01-2-2V7z"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 7l9 6 9-6"/></svg>
+        </div>
+        <h3 class="text-stone-50 font-semibold mb-1">Email</h3>
+        <p class="text-stone-400 text-sm break-all">dtrtheprince@gmail.com</p>
+      </a>
+
+      <a href="https://www.linkedin.com/in/tiru519" target="_blank" rel="noopener" class="reveal card-hover block bg-pine-800/60 border border-white/5 rounded-2xl p-6">
+        <div class="w-11 h-11 rounded-xl bg-accent/15 flex items-center justify-center mb-4">
+          <svg class="w-6 h-6 text-accent" fill="currentColor" viewBox="0 0 24 24"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.2 8h4.6v14H.2V8zm7.6 0h4.4v1.9h.1c.6-1.2 2.1-2.4 4.4-2.4 4.7 0 5.6 3.1 5.6 7.1V22h-4.6v-6.5c0-1.6 0-3.6-2.2-3.6s-2.6 1.7-2.6 3.5V22H7.8V8z"/></svg>
+        </div>
+        <h3 class="text-stone-50 font-semibold mb-1">LinkedIn</h3>
+        <p class="text-stone-400 text-sm break-all">linkedin.com/in/tiru519</p>
+      </a>
+
+      <a href="https://github.com/Thiru2646" target="_blank" rel="noopener" class="reveal card-hover block bg-pine-800/60 border border-white/5 rounded-2xl p-6">
+        <div class="w-11 h-11 rounded-xl bg-accent/15 flex items-center justify-center mb-4">
+          <svg class="w-6 h-6 text-accent" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 015.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 1.28.41.36.78 1.06.78 2.14v3.17c0 .3.2.67.8.55A11.51 11.51 0 0023.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+        </div>
+        <h3 class="text-stone-50 font-semibold mb-1">GitHub</h3>
+        <p class="text-stone-400 text-sm break-all">github.com/Thiru2646</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="border-t border-white/5 bg-pine-950 py-10">
+  <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+    <p class="text-stone-400 text-sm">&copy; 2026 <span class="text-stone-200 font-medium">Thirupathi Reddy</span>. All rights reserved.</p>
+    <div class="flex items-center gap-6 text-sm">
+      <a href="https://github.com/Thiru2646" target="_blank" rel="noopener" class="text-stone-400 hover:text-accent-light">GitHub</a>
+      <a href="https://www.linkedin.com/in/tiru519" target="_blank" rel="noopener" class="text-stone-400 hover:text-accent-light">LinkedIn</a>
+      <a href="mailto:dtrtheprince@gmail.com" class="text-stone-400 hover:text-accent-light">Email</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Mobile menu
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click', () => {
+    const open = mobileMenu.classList.toggle('hidden') === false;
+    menuBtn.setAttribute('aria-expanded', open);
+  });
+  document.querySelectorAll('.mobile-link').forEach(link => {
+    link.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  // Reveal on scroll
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
